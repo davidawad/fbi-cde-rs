@@ -1,0 +1,21 @@
+{
+  "last_refresh_date": {"UCR": "12/15/2026"},
+  "incident_section": {
+    "bias": {
+      "Anti-Black or African American": 4,
+      "Anti-Jewish": 2
+    },
+    "bias_category": {
+      "Race/Ethnicity/Ancestry": 6,
+      "Religion": 2,
+      "Sexual Orientation": 1,
+      "Gender Identity": 0,
+      "Disability": 0,
+      "Gender": 0,
+      "Multiple Bias": 1
+    }
+  },
+  "bias_section": {
+    "offense_type": {"Intimidation": 9}
+  }
+}
